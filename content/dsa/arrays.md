@@ -1,9 +1,11 @@
 ---
 title: "Arrays"
 description: "Mastering fundamental data structures"
-tags: ["DSA", "Basics"]
+tags: ["DSA","Basics"]
+subcategory: ""
 lastUpdated: "2026-03-24"
 ---
+
 
 # Arrays
 
@@ -13,6 +15,8 @@ An array is a linear data structure that stores elements of the same type in con
 - **Index-based access:** O(1)
 - **Search (Unsorted):** O(n)
 - **Search (Sorted):** O(log n)
+
+Updated by subagent.
 - **Insertion/Deletion (at end):** O(1)
 - **Insertion/Deletion (at start/middle):** O(n)
 
